@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Базовые селекторы</title>
+    <style>
+        /* Универсальный селектор */
+        * {
+            box-sizing: border-box;
+        }
+
+        /* Селектор по тегу */
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #1a1a2e;
+            margin: 20px;
+            line-height: 1.6;
+        }
+
+        /* Группировка через запятую */
+        h1, h2, h3 {
+            color: #2e7d32;
+            margin-top: 0;
+        }
+
+        /* Селектор по id */
+        #title {
+            font-size: 36px;
+            text-align: center;
+            border-bottom: 3px solid #4caf50;
+            padding-bottom: 10px;
+        }
+
+        /* Селектор по классу */
+        .lead {
+            font-size: 18px;
+            color: #1a4f7c;
+            font-style: italic;
+        }
+
+        /* Селектор по тегу p */
+        p {
+            margin: 12px 0;
+        }
+
+        /* Два класса слитно */
+        .box {
+            padding: 16px;
+            border: 1px solid #ccc;
+            background: #fafaf7;
+            margin-bottom: 10px;
+            border-radius: 6px;
+        }
+
+        .box.highlight {
+            background: #e8f5e9;
+            border-color: #4caf50;
+        }
+
+        /* Три класса слитно */
+        .box.highlight.large {
+            padding: 32px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 id="title">Заголовок страницы</h1>
+
+    <p>Обычный абзац без класса.</p>
+    <p class="lead">Абзац с классом <code>.lead</code> — синий, курсив.</p>
+
+    <div class="box">Обычный блок</div>
+    <div class="box highlight">Блок с классами <code>.box.highlight</code> — зелёный фон</div>
+    <div class="box highlight large">Блок с классами <code>.box.highlight.large</code> — большой и жирный</div>
+
+</body>
+</html>

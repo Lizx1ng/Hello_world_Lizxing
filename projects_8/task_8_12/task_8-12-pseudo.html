@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Псевдоклассы и селекторы по атрибутам</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+        }
+
+        /* Первый пункт списка */
+        li:first-child {
+            font-weight: bold;
+            color: #2e7d32;
+        }
+
+        /* Последний пункт списка */
+        li:last-child {
+            font-style: italic;
+            color: #1a4f7c;
+        }
+
+        /* Каждый третий пункт (бонус) */
+        li:nth-child(3n) {
+            background: #fff5e0;
+        }
+
+        /* Разделители — кроме первого */
+        li:not(:first-child) {
+            border-top: 1px solid #ddd;
+        }
+
+        /* Чётные строки таблицы */
+        tr:nth-child(even) {
+            background: #e0eaff;
+        }
+
+        /* Ссылки при наведении */
+        a:hover {
+            color: red;
+            text-decoration: underline;
+        }
+
+        /* Поля при фокусе */
+        input:focus {
+            border: 2px solid #4caf50;
+            outline: none;
+        }
+
+        /* Обязательные поля */
+        input:required {
+            border: 1px solid #d9534f;
+            background: #fff5f5;
+        }
+
+        /* Селектор по атрибуту: PDF-ссылки */
+        a[href$=".pdf"] {
+            color: #c44e52;
+            font-weight: bold;
+        }
+
+        /* Внешние ссылки — значок ↗ */
+        a[href^="http"]::after {
+            content: " ↗";
+            color: #4C72B0;
+        }
+
+        table {
+            border-collapse: collapse;
+            margin: 16px 0;
+        }
+
+        td, th {
+            border: 1px solid #ccc;
+            padding: 6px 12px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Псевдоклассы и селекторы по атрибутам</h1>
+
+    <h2>Список</h2>
+    <ol>
+        <li>Первый пункт</li>
+        <li>Второй пункт</li>
+        <li>Третий пункт</li>
+        <li>Четвёртый пункт</li>
+        <li>Пятый пункт</li>
+        <li>Шестой пункт</li>
+    </ol>
+
+    <h2>Таблица</h2>
+    <table>
+        <tr><th>Студент</th><th>Оценка</th></tr>
+        <tr><td>Иванов</td><td>5</td></tr>
+        <tr><td>Петров</td><td>4</td></tr>
+        <tr><td>Сидоров</td><td>3</td></tr>
+        <tr><td>Кузнецов</td><td>5</td></tr>
+        <tr><td>Смирнов</td><td>4</td></tr>
+    </table>
+
+    <h2>Ссылки</h2>
+    <ul>
+        <li><a href="about.html">Внутренняя ссылка</a></li>
+        <li><a href="https://stepik.org" target="_blank" rel="noopener noreferrer">Внешняя ссылка (Stepik)</a></li>
+        <li><a href="document.pdf">Ссылка на PDF</a></li>
+    </ul>
+
+    <h2>Форма</h2>
+    <form>
+        <p><input type="text" placeholder="Обычное поле"></p>
+        <p><input type="email" required placeholder="E-mail (обязательное)"></p>
+        <p><button type="submit">Отправить</button></p>
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Единицы измерения в CSS</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+            margin: 20px;
+        }
+
+        .box {
+            border: 1px solid #4caf50;
+            padding: 12px;
+            margin-bottom: 10px;
+            background: #fafaf7;
+        }
+
+        .size-px {
+            width: 200px;
+        }
+
+        .size-em {
+            width: 15em;
+        }
+
+        .size-rem {
+            width: 12rem;
+        }
+
+        .size-percent {
+            width: 50%;
+        }
+
+        .size-vw {
+            width: 30vw;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Единицы измерения</h1>
+
+    <div class="box size-px">Блок 1 — width: 200px (не меняется при изменении окна)</div>
+    <div class="box size-em">Блок 2 — width: 15em (зависит от font-size)</div>
+    <div class="box size-rem">Блок 3 — width: 12rem (зависит от font-size html)</div>
+    <div class="box size-percent">Блок 4 — width: 50% (половина ширины окна)</div>
+    <div class="box size-vw">Блок 5 — width: 30vw (30% ширины окна)</div>
+
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Анатомия CSS-правила</title>
+    <style>
+        /* Однострочный комментарий: базовые стили страницы */
+        body {
+            font-family: "Arial", "Helvetica", sans-serif;
+            background: #f5f5f5;
+            color: #1a1a2e;
+            margin: 20px;
+            line-height: 1.6;
+        }
+
+        /*
+        Многострочный комментарий:
+        стили для главного заголовка.
+        Используем HEX-цвет и отступы.
+        */
+        h1 {
+            color: #2e7d32;
+            font-size: 32px;
+            text-align: center;
+            border-bottom: 3px solid #4caf50;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: #1a4f7c;
+            font-size: 24px;
+            margin-top: 24px;
+            margin-bottom: 8px;
+        }
+
+        p {
+            font-size: 16px;
+            color: #333;
+            margin-bottom: 12px; /* комментарий в конце строки */
+            text-align: justify;
+        }
+
+        a {
+            color: #1a73e8;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            color: red;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Анатомия CSS-правила</h1>
+
+    <h2>Селектор и блок объявлений</h2>
+    <p>Каждое CSS-правило состоит из селектора и блока объявлений в фигурных скобках.</p>
+    <p>Селектор отвечает на вопрос «кому применить стили», а объявления — «что именно сделать».</p>
+
+    <h2>Свойства и значения</h2>
+    <p>Внутри блока идут пары «свойство: значение», разделённые точкой с запятой.</p>
+
+    <a href="https://example.com">Пример ссылки — наведи, чтобы проверить :hover</a>
+
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карточки с приоритетами</title>
+    <style>
+        .card {
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            padding: 16px;
+            margin: 12px 0;
+            background: #fff;
+        }
+
+        .priority-high {
+            border-left: 6px solid #d9534f;
+        }
+
+        .priority-medium {
+            border-left: 6px solid #f0ad4e;
+        }
+
+        .priority-low {
+            border-left: 6px solid #5cb85c;
+        }
+
+        .featured {
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            background: #f9f9ff;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Мои задачи</h1>
+
+    <div class="card priority-high featured">
+        <h3>Сдать задание 8-9</h3>
+        <p>Сделать страницу с якорями и карточками. Важная задача — отмечена как featured.</p>
+    </div>
+
+    <div class="card priority-high">
+        <h3>Подготовить отчёт по БД</h3>
+        <p>Собрать статистику по ценам и построить графики.</p>
+    </div>
+
+    <div class="card priority-medium">
+        <h3>Разобрать JOIN</h3>
+        <p>Повторить INNER JOIN и LEFT JOIN на примере students и enrollments.</p>
+    </div>
+
+    <div class="card priority-medium">
+        <h3>Сделать скриншоты</h3>
+        <p>Скриншоты для task_8-2 и task_8-6.</p>
+    </div>
+
+    <div class="card priority-low">
+        <h3>Почитать про семантику</h3>
+        <p>Повторить теги header, nav, main, footer, section, article.</p>
+    </div>
+
+    <div class="card priority-low">
+        <h3>Посмотреть CSS-селекторы</h3>
+        <p>Потренироваться в селекторах по id, class, data-*.</p>
+    </div>
+
+</body>
+</html>
